@@ -57,6 +57,12 @@ ssh -G web1 | ./wcgo --top 3 -
 words   38      unique  17
 ```
 
+## Notes
+
+`--top 0` prints every word, which helps when piping the report into `head`
+or `sort`. Words keep interior punctuation, so `web1.internal` stays a single
+entry while surrounding punctuation is trimmed.
+
 ## Tests
 
 ```sh
